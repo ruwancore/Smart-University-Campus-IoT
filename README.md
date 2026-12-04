@@ -134,7 +134,7 @@ An IoT-based smart university campus simulation developed using Cisco Packet Tra
 
 ## 👨‍💻 Developer
 
-Developed by **ruwan-tech** as a personal networking and IoT portfolio project.
+Developed by **ruwancore** as a personal networking and IoT portfolio project.
 
 ## ⭐ Conclusion
 
